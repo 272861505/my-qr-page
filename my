@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拨打电话</title>
+</head>
+<body style="text-align:center;font-family:sans-serif;padding-top:60px;">
+  <p style="font-size:24px;">电话号码：138****8000</p>
+  <a href="tel:13800138000" 
+     style="display:inline-block;margin:20px;padding:15px 40px;background:#07c160;color:#fff;
+            text-decoration:none;border-radius:8px;font-size:20px;">
+    📞 拨打
+  </a>
+  <br>
+  <a href="sms:13800138000"
+     style="display:inline-block;padding:15px 40px;background:#576b95;color:#fff;
+            text-decoration:none;border-radius:8px;font-size:20px;">
+    💬 发短信
+  </a>
+</body>
+</html>
